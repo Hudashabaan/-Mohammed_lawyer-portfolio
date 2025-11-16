@@ -1,9 +1,7 @@
 /* style.css */
 @charset "UTF-8"; 
 
-/* ===================================================================
-   1. الإعدادات الأساسية والخلفية (Base & Background)
-   =================================================================== */
+
 
 * {
  margin: 0;
@@ -15,8 +13,8 @@ body {
  font-family: "Poppins", sans-serif;
  /* خلفية متدرجة داكنة */
  background: radial-gradient(circle at top right, #1a0b60, #0b1440, #09061a);
- color: #f0f4ff; /* لون نص فاتح */
- overflow-x: hidden; /* منع التمرير الأفقي */
+ color: #f0f4ff; 
+ overflow-x: hidden; 
  line-height: 1.6;
 }
 
@@ -56,9 +54,7 @@ a:hover {
  text-shadow: 0 0 8px rgba(123, 97, 255, 0.7); /* توهج خفيف */
 }
 
-/* ===================================================================
-   2. تخطيط الصفحة الرئيسي (Layout Structure)
-   =================================================================== */
+
 
 .container {
  display: flex;
@@ -86,9 +82,7 @@ a:hover {
  min-width: 350px;
 }
 
-/* ===================================================================
-   3. تنسيق الشريط الجانبي (Sidebar Styling)
-   =================================================================== */
+
 
 .photo-section {
  text-align: center;
@@ -140,9 +134,6 @@ a:hover {
 }
 
 
-/* ===================================================================
-   4. تنسيق الكروت والمحتوى (Card & Content Styling)
-   =================================================================== */
 
 .card {
  background: rgba(255,255,255,0.1);
@@ -155,7 +146,6 @@ a:hover {
  border: 1px solid rgba(255, 255, 255, 0.2); /* إطار خفيف */
 }
 
-/* تأثير الانبهار عند التمرير */
 .card:hover {
  transform: scale(1.01);
  box-shadow: 0 10px 40px rgba(110,140,255,0.4);
@@ -184,12 +174,11 @@ a:hover {
 }
 
 .card.active .content {
- max-height: 1500px; /* قيمة كبيرة لضمان ظهور المحتوى كاملاً */
+ max-height: 1500px; 
  opacity: 1;
  transform: translateY(0);
 }
 
-/* أيقونات الفتح والطي */
 .card h2::after {
  content: '+';
  position: absolute;
@@ -206,7 +195,6 @@ a:hover {
 }
 
 
-/* تنسيق قائمة الخبرة */
 .content h3 {
  color: #a4b8ff;
  font-size: 1.2em;
@@ -215,7 +203,7 @@ a:hover {
 }
 
 .content ul {
- list-style-type: none; /* إزالة النقطة الافتراضية */
+ list-style-type: none; 
  padding-left: 0;
  margin-top: 10px;
 }
@@ -237,9 +225,7 @@ a:hover {
  top: 3px;
 }
 
-/* ===================================================================
-   5. تنسيق المهارات والحركة المتسلسلة (Skills Styling)
-   =================================================================== */
+
 
 .skills {
  display: flex;
@@ -249,18 +235,16 @@ a:hover {
 }
 
 .skill {
-/* خلفية متدرجة حديثة للفقاعات */
  background: linear-gradient(120deg, #6a5acd, #3b82f6); 
  color: white;
  padding: 8px 14px;
  border-radius: 8px;
- opacity: 0; /* مخفية افتراضيًا */
- transform: scale(0.8); /* تبدأ صغيرة */
+ opacity: 0; 
+ transform: scale(0.8); 
  transition: all 0.4s ease;
  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
 }
 
-/* الحركة عند إضافة فئة 'show' بواسطة JavaScript */
 .skill.show {
  opacity: 1;
  transform: scale(1);
@@ -272,9 +256,7 @@ background: linear-gradient(120deg, #3b82f6, #6a5acd);
 }
 
 
-/* ===================================================================
-   6. الاستجابة (Responsiveness)
-   =================================================================== */
+
 
 @media (max-width: 992px) {
  .container {
@@ -296,6 +278,7 @@ background: linear-gradient(120deg, #3b82f6, #6a5acd);
  margin-bottom: 20px;
  }
 }
+
 
 
 
